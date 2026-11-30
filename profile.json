@@ -1,0 +1,37 @@
+{
+  "name": "dsh-profile-desktop",
+  "private": true,
+  "dependencies": {
+    "superpowers-dsh": "0.4.0",
+    "@tt-a1i/archify-dsh": "1.0.0",
+    "@smalltailqwq/dsh-client-ui-skin-deep-whale-manager": "0.1.8",
+    "dshmarket": "1.73.11",
+    "dsh-context": "0.85.1",
+    "billion-context": "0.1.218",
+    "dsh-claude-preset": "1.0.1",
+    "dsh-closure-pet": "https://codeload.github.com/sihanhope7-oss/dsh-closure-pet/tar.gz/20693c23cda9e2b8ed7cf489a38a54ea755cac71",
+    "dsh-closure-skin": "https://github.com/fengshiyangrouguan/dsh-closure-skin/releases/download/v0.1.1/dsh-closure-skin-0.1.1.tgz",
+    "dsh-codex-subscription": "3.2.36"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+        "superpowers-dsh",
+        "@tt-a1i/archify-dsh",
+        "@smalltailqwq/dsh-client-ui-skin-deep-whale-manager",
+        "@deepseek-ai/dsh-experimental-auto-review",
+        "@deepseek-ai/dsh-experimental-tool-worktree",
+        "dshmarket",
+        "dsh-context",
+        "billion-context",
+        "dsh-claude-preset",
+        "dsh-closure-pet",
+        "dsh-closure-skin",
+        "dsh-codex-subscription"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "settings": {
+    "bubble": true,
+    "bubbleScale": 60,
+    "bubbleTiers": true,
+    "mirror": "never",
+    "opacity": 1,
+    "plate": false,
+    "size": 0.75,
+    "snapStrength": 90,
+    "sound": true,
+    "voice": false,
+    "voiceLang": "zh",
+    "voiceVolume": 0.7,
+    "volume": 0.7
+  }
+}
